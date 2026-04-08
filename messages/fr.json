@@ -1,0 +1,265 @@
+{
+  "Navigation": {
+    "home": "Accueil",
+    "methodology": "Méthodologie",
+    "useCases": "Cas d'usage",
+    "openSource": "Open Source",
+    "about": "À propos",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "Home": {
+    "hero": {
+      "title": "Economy as a Code",
+      "subtitle": "Une approche technique des indicateurs ESG",
+      "description": "Mesurez l'impact économique, social, fiscal et carbone des entreprises de manière fiable et auditable, grâce à la donnée ouverte.",
+      "cta": "Découvrir la méthodologie",
+      "ctaSecondary": "Voir sur GitHub"
+    },
+    "indicators": {
+      "sectionTitle": "Quatre indicateurs, une vision complète",
+      "sectionDescription": "L'EaaC mesure l'impact global d'une entreprise sur les territoires à travers quatre dimensions complémentaires.",
+      "ie": {
+        "name": "Impact Économique",
+        "abbr": "IE",
+        "description": "Évalue l'apport de l'activité économique dans les territoires : combien l'entreprise rapporte-t-elle aux territoires ?"
+      },
+      "is": {
+        "name": "Impact Social",
+        "abbr": "IS",
+        "description": "Mesure l'apport en emplois de l'activité économique : combien d'emplois l'entreprise apporte-t-elle aux territoires ?"
+      },
+      "if": {
+        "name": "Impact Fiscal",
+        "abbr": "IF",
+        "description": "Évalue l'apport en impôts, taxes et versements assimilés : quelle est la contribution fiscale dans les territoires ?"
+      },
+      "ic": {
+        "name": "Impact Carbone",
+        "abbr": "IC",
+        "description": "Mesure l'impact en CO2e via les facteurs d'émission GES de l'ADEME : quel est l'impact carbone de l'activité économique ?"
+      }
+    },
+    "principles": {
+      "sectionTitle": "Les principes fondateurs",
+      "openData": {
+        "title": "Données ouvertes",
+        "description": "Basée exclusivement sur des données certifiées en source ouverte, conformément à la directive européenne INSPIRE."
+      },
+      "reproducible": {
+        "title": "Reproductible",
+        "description": "Chaque indicateur repose sur des formules documentées et vérifiables. Les résultats sont auditables par tous."
+      },
+      "transparent": {
+        "title": "Transparente",
+        "description": "Méthodologie publiée en open source depuis 2022. Accessible, critiquable et améliorable par la communauté."
+      }
+    },
+    "cta": {
+      "title": "Prêt à mesurer l'impact réel ?",
+      "description": "Découvrez comment l'Economy as a Code peut transformer votre approche des indicateurs ESG.",
+      "book": "Lire le livre",
+      "useCases": "Explorer les cas d'usage"
+    }
+  },
+  "Methodology": {
+    "title": "La méthodologie EaaC",
+    "subtitle": "Une approche technique de la mesure d'impact ESG",
+    "definition": {
+      "title": "Définition",
+      "content": "L'Economy as a Code (EaaC) est une méthode de mesure des indicateurs ESG d'une entreprise, basée sur l'ensemble des données certifiées en source ouverte. Elle permet de comprendre l'impact de l'activité économique d'une entité sur l'ensemble des territoires où elle a une présence directe, indirecte ou induite."
+    },
+    "indicators": {
+      "title": "Les quatre indicateurs d'impact",
+      "ie": {
+        "name": "Impact Économique (IE)",
+        "formula": "IE_ent = IE_D + IE_I + IE_In",
+        "direct": "Impact Économique Direct (IE_D) : le chiffre d'affaires total net de l'entreprise.",
+        "indirect": "Impact Économique Indirect (IE_I) : le montant total des dépenses fournisseurs.",
+        "induced": "Impact Économique Induit (IE_In) : la consommation des ménages générée par les emplois directs et indirects."
+      },
+      "is": {
+        "name": "Impact Social (IS)",
+        "formula": "IS_ent = IS_D + IS_I + IS_In",
+        "direct": "Impact Social Direct (IS_D) : les emplois directement générés par l'entreprise.",
+        "indirect": "Impact Social Indirect (IS_I) : les emplois générés chez ses fournisseurs.",
+        "induced": "Impact Social Induit (IS_In) : les emplois générés par la consommation des ménages."
+      },
+      "if": {
+        "name": "Impact Fiscal (IF)",
+        "formula": "IF_ent = IF_D + IF_I + IF_In",
+        "direct": "Impact Fiscal Direct (IF_D) : les impôts, taxes et versements payés par l'entreprise.",
+        "indirect": "Impact Fiscal Indirect (IF_I) : les impôts payés par ses fournisseurs proportionnellement aux dépenses.",
+        "induced": "Impact Fiscal Induit (IF_In) : les impôts générés par la consommation des ménages."
+      },
+      "ic": {
+        "name": "Impact Carbone (IC)",
+        "formula": "IC_ent = IC_D + IC_I + IC_In",
+        "direct": "Impact Carbone Direct (IC_D) : le CO2e émis par l'impact économique direct.",
+        "indirect": "Impact Carbone Indirect (IC_I) : le CO2e émis par l'impact économique indirect.",
+        "induced": "Impact Carbone Induit (IC_In) : le CO2e émis par l'impact économique induit."
+      }
+    },
+    "matrix": {
+      "title": "La matrice d'impact ESG",
+      "description": "L'impact ESG total d'une entreprise se décompose en trois types d'effets (directs, indirects, induits) croisés avec les quatre indicateurs.",
+      "formula": "IESG_ent = IE_ent + IS_ent + IF_ent + IC_ent",
+      "direct": "Effets Directs",
+      "indirect": "Effets Indirects",
+      "induced": "Effets Induits",
+      "total": "Impact Total"
+    },
+    "sources": {
+      "title": "Sources de données",
+      "description": "L'EaaC s'appuie sur des données certifiées en source ouverte, démocratisées par la directive européenne INSPIRE de 2007.",
+      "items": {
+        "rne": "Registre National des Entreprises (RNE)",
+        "insee": "Données INSEE (emploi, démographie, économie)",
+        "fiscal": "Données fiscales publiques",
+        "ademe": "Base Empreinte de l'ADEME (facteurs d'émission GES)"
+      }
+    }
+  },
+  "UseCases": {
+    "title": "Cas d'usage",
+    "subtitle": "L'EaaC répond à des besoins concrets dans des contextes variés",
+    "csrd": {
+      "title": "Rapport extra-financier réglementaire",
+      "description": "Avec l'obligation légale imposée par la directive CSRD, de nombreuses entreprises doivent fournir des rapports détaillés sur leurs performances ESG. L'EaaC offre une approche technique rapide et fiable pour produire ces indicateurs.",
+      "highlight": "50 000 entreprises concernées initialement, jusqu'à 4 millions d'ici 2029"
+    },
+    "marketing": {
+      "title": "Marketing institutionnel et stratégie commerciale",
+      "description": "Les entreprises transforment leurs engagements ESG en avantage concurrentiel. En démontrant leur impact positif sur les territoires, elles se différencient et attirent des consommateurs exigeants.",
+      "highlight": "Exemple : Groupama valorise son impact territorial via l'EaaC"
+    },
+    "investment": {
+      "title": "Validation de thèse d'investissement",
+      "description": "Les fonds d'investissement utilisent l'EaaC pour valider la conformité ESG des entreprises de leur portefeuille. L'approche automatisée et certifiée permet de justifier les choix auprès des investisseurs.",
+      "highlight": "Score d'Impact Territorial d'Eiffel Investment Group"
+    }
+  },
+  "OpenSource": {
+    "title": "Open Source",
+    "subtitle": "La transparence comme fondement de la crédibilité",
+    "philosophy": {
+      "title": "Pourquoi l'open source ?",
+      "description": "Dans un domaine où la confiance est primordiale, la transparence méthodologique est essentielle. En publiant l'intégralité de la méthodologie en open source, nous permettons à chacun de vérifier, reproduire et améliorer les résultats. C'est la condition sine qua non d'une mesure d'impact crédible."
+    },
+    "book": {
+      "title": "Le livre",
+      "description": "Economy as a Code : Une approche technique des indicateurs ESG. Comment mesurer l'impact économique, social, fiscal et carbone des entreprises, de manière fiable et auditable ?",
+      "isbn": "ISBN : 9798340888723",
+      "author": "Par Tristan Méneret",
+      "cta": "Disponible sur Amazon"
+    },
+    "github": {
+      "title": "Dépôt GitHub",
+      "description": "Le code source de la méthodologie est disponible sur GitHub, permettant à chacun d'exploiter l'EaaC sur ses propres serveurs.",
+      "comingSoon": "Bientôt disponible",
+      "notify": "Être notifié du lancement",
+      "cta": "Voir sur GitHub"
+    },
+    "partner": {
+      "label": "Partenaire d'implémentation officiel",
+      "title": "IN France (Groupe Société.com)",
+      "description": "IN France est le partenaire officiel d'implémentation de la méthodologie Economy as a Code. Spécialiste de la donnée d'entreprise, IN France accompagne les organisations dans le déploiement opérationnel de la mesure d'impact ESG sur les territoires.",
+      "cta": "Découvrir IN France"
+    }
+  },
+  "About": {
+    "title": "À propos",
+    "subtitle": "L'histoire derrière Economy as a Code",
+    "bio": {
+      "name": "Tristan Méneret",
+      "role": "Auteur de l'Economy as a Code",
+      "description": "Animé par un engagement sincère envers la transparence et la vérité, Tristan Méneret a conçu l'Economy as a Code pour offrir des référentiels fiables et auditables pour la mesure des indicateurs d'impact ESG en France et dans l'Union Européenne. Son objectif : démocratiser l'accès à des informations précises pour permettre aux entreprises de naviguer dans un monde où la transparence et la responsabilité sont devenues impératives."
+    },
+    "inFrance": {
+      "title": "IN France",
+      "description": "IN France est l'entreprise fondée par Tristan Méneret qui met en application la méthodologie Economy as a Code pour ses clients. Elle accompagne les entreprises dans la mesure et la communication de leur impact ESG sur les territoires."
+    },
+    "timeline": {
+      "title": "Dates clés",
+      "items": {
+        "2022": "Publication initiale de la méthodologie en open source",
+        "2024": "Publication du livre « Economy as a Code » (ISBN 9798340888723)",
+        "2025": "Lancement du site economy-as-a-code.com",
+        "soon": "Mise à disposition du dépôt GitHub public"
+      }
+    }
+  },
+  "Blog": {
+    "title": "Blog",
+    "subtitle": "Réflexions et actualités autour de la méthodologie EaaC",
+    "readMore": "Lire l'article",
+    "readingTime": "{minutes} min de lecture",
+    "noPosts": "Aucun article pour le moment.",
+    "backToBlog": "Retour au blog"
+  },
+  "Contact": {
+    "title": "Contact",
+    "subtitle": "Une question sur la méthodologie ? Un projet de collaboration ?",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "subject": "Sujet",
+      "subjects": {
+        "methodology": "Question sur la méthodologie",
+        "collaboration": "Proposition de collaboration",
+        "press": "Demande presse",
+        "other": "Autre"
+      },
+      "message": "Message",
+      "send": "Envoyer",
+      "success": "Message envoyé avec succès.",
+      "error": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "direct": {
+      "title": "Contact direct",
+      "email": "contact@economy-as-a-code.com"
+    }
+  },
+  "Footer": {
+    "methodology": "Méthodologie",
+    "useCases": "Cas d'usage",
+    "openSource": "Open Source",
+    "about": "À propos",
+    "blog": "Blog",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "copyright": "© {year} Economy as a Code. Tous droits réservés.",
+    "isbn": "ISBN 9798340888723",
+    "tagline": "Une méthodologie open source pour la mesure d'impact ESG"
+  },
+  "Metadata": {
+    "home": {
+      "title": "Economy as a Code | Méthodologie ESG open source",
+      "description": "Mesurez l'impact économique, social, fiscal et carbone des entreprises de manière fiable et auditable grâce à la donnée ouverte."
+    },
+    "methodology": {
+      "title": "Méthodologie | Economy as a Code",
+      "description": "Découvrez les quatre indicateurs d'impact ESG de l'Economy as a Code : économique, social, fiscal et carbone."
+    },
+    "useCases": {
+      "title": "Cas d'usage | Economy as a Code",
+      "description": "Rapport CSRD, marketing institutionnel, validation de thèse d'investissement : les applications concrètes de l'EaaC."
+    },
+    "openSource": {
+      "title": "Open Source | Economy as a Code",
+      "description": "Méthodologie publiée en open source depuis 2022. Livre disponible, dépôt GitHub à venir."
+    },
+    "about": {
+      "title": "À propos | Economy as a Code",
+      "description": "L'histoire de l'Economy as a Code par Tristan Méneret, fondateur de IN France."
+    },
+    "blog": {
+      "title": "Blog | Economy as a Code",
+      "description": "Réflexions et actualités autour de la méthodologie EaaC et de la mesure d'impact ESG."
+    },
+    "contact": {
+      "title": "Contact | Economy as a Code",
+      "description": "Contactez-nous pour toute question sur la méthodologie Economy as a Code."
+    }
+  }
+}
